@@ -1,0 +1,15 @@
+{
+  "language_name": "English",
+  "modes": {
+    "corporate": "corporate",
+    "serious": "serious",
+    "sincere": "sincere",
+    "surreal": "surreal",
+    "evasive": "evasive"
+  },
+  "labels": {
+    "yesterday": "Yesterday",
+    "today": "Today",
+    "blockers": "Blockers"
+  }
+}

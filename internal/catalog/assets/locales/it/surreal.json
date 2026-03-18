@@ -1,0 +1,70 @@
+{
+  "yesterday_start": [
+    "ieri",
+    "ieri con intensità variabile",
+    "nel continuum temporale di ieri",
+    "durante la parentesi cosmica di ieri"
+  ],
+  "yesterday_subject": [
+    "ho interrogato la pipeline",
+    "ho negoziato con il componente legacy",
+    "ho osservato il bug finché non si è sentito visto",
+    "ho praticato debugging profondo ma spirituale",
+    "ho rincorso una configurazione semovente",
+    "ho tentato di convincere il deploy a collaborare",
+    "ho allineato il caos",
+    "ho esplorato un comportamento ostinatamente creativo"
+  ],
+  "yesterday_object": [
+    "del servizio che nessuno osa toccare",
+    "di un endpoint che ha scelto la violenza",
+    "della dashboard dai mille stati d'animo",
+    "del sistema che localmente mente",
+    "del flusso che cambia se osservato",
+    "del modulo ereditato da un'epoca crudele",
+    "di una issue che si riproduce solo per dispetto",
+    "della build teatralmente instabile"
+  ],
+  "today_start": [
+    "oggi",
+    "oggi salvo collasso della realtà",
+    "nella fragile finestra di oggi",
+    "oggi, se il tempo è lineare,"
+  ],
+  "today_action": [
+    "provo a domare",
+    "tento di finalizzare",
+    "porto avanti",
+    "cerco di sbloccare",
+    "metto in sicurezza",
+    "rendo presentabile",
+    "esorcizzo",
+    "conto di civilizzare"
+  ],
+  "today_object": [
+    "la parte che ieri sembrava facile",
+    "i test che giudicano in silenzio",
+    "l'integrazione che respira autonomamente",
+    "la validazione finale del rito",
+    "il perimetro ancora umanamente comprensibile",
+    "la documentazione minima per placare gli dei",
+    "il bug intermittente ma vanitoso",
+    "la convergenza tra codice, ambiente e destino"
+  ],
+  "blocker_start": [
+    "bloccanti:",
+    "come bloccanti oggi:",
+    "lato bloccanti:",
+    "sul fronte bloccanti:"
+  ],
+  "blockers": [
+    "nessuno, a parte la condizione umana",
+    "attendo che il sistema smetta di esprimersi liberamente",
+    "il requisito è aperto a interpretazioni esoteriche",
+    "la build passa localmente con sospetta sicurezza",
+    "c'è un bug che compare con tempismo teatrale",
+    "dipendo dall'umore dell'ambiente",
+    "solo il tempo, lo spazio e una variabile maledetta",
+    "nessuno di tecnico, ma diversi di spirituale"
+  ]
+}

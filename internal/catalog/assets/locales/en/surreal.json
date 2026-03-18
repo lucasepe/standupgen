@@ -1,0 +1,70 @@
+{
+  "yesterday_start": [
+    "yesterday",
+    "yesterday with variable intensity",
+    "in yesterday's time continuum",
+    "during yesterday's cosmic interlude"
+  ],
+  "yesterday_subject": [
+    "I interrogated the pipeline",
+    "I negotiated with the legacy component",
+    "I stared at the bug until it felt seen",
+    "I practiced deep but spiritual debugging",
+    "I chased a self-propelled configuration",
+    "I tried to persuade deployment to cooperate",
+    "I aligned the chaos",
+    "I explored a stubbornly creative behavior"
+  ],
+  "yesterday_object": [
+    "in the service nobody dares touch",
+    "for an endpoint that chose violence",
+    "in the dashboard with a thousand moods",
+    "in the system that lies locally",
+    "in the flow that changes when observed",
+    "in the module inherited from a cruel era",
+    "for an issue that reproduces out of spite",
+    "in the theatrically unstable build"
+  ],
+  "today_start": [
+    "today",
+    "today unless reality collapses",
+    "in today's fragile window",
+    "today, if time remains linear,"
+  ],
+  "today_action": [
+    "try to tame",
+    "attempt to finalize",
+    "move forward with",
+    "try to unblock",
+    "make safe",
+    "make presentable",
+    "exorcise",
+    "civilize"
+  ],
+  "today_object": [
+    "the part that looked easy yesterday",
+    "the tests that judge in silence",
+    "the integration that breathes on its own",
+    "the final validation ritual",
+    "the still-humanly-comprehensible perimeter",
+    "the minimum documentation required to appease the gods",
+    "the intermittent but vain bug",
+    "the convergence of code, environment, and destiny"
+  ],
+  "blocker_start": [
+    "blockers:",
+    "today's blockers:",
+    "on the blocker front:",
+    "as for blockers:"
+  ],
+  "blockers": [
+    "none, apart from the human condition",
+    "I am waiting for the system to stop expressing itself so freely",
+    "the requirement is open to esoteric interpretations",
+    "the build passes locally with suspicious confidence",
+    "there is a bug with theatrical timing",
+    "I depend on the mood of the environment",
+    "just time, space, and one cursed variable",
+    "nothing technical, several spiritual"
+  ]
+}

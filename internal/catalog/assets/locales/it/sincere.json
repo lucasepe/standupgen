@@ -1,0 +1,70 @@
+{
+  "yesterday_start": [
+    "ieri",
+    "ieri onestamente",
+    "se devo essere sincero ieri",
+    "ieri in pratica"
+  ],
+  "yesterday_subject": [
+    "ho cercato di capire il contesto",
+    "ho letto codice vecchio",
+    "ho perso più tempo del previsto",
+    "ho fatto debugging",
+    "ho provato a riprodurre il problema",
+    "ho chiarito solo una parte del task",
+    "ho inseguito una cosa che sembrava semplice",
+    "ho sistemato poco ma almeno qualcosa"
+  ],
+  "yesterday_object": [
+    "del servizio legacy",
+    "di una issue poco chiara",
+    "della configurazione",
+    "del flusso di deploy",
+    "dell'integrazione esterna",
+    "di un bug intermittente",
+    "del task attuale",
+    "di una parte che conosco ancora poco"
+  ],
+  "today_start": [
+    "oggi",
+    "oggi realisticamente",
+    "oggi il piano è",
+    "oggi provo a"
+  ],
+  "today_action": [
+    "andare avanti con",
+    "chiudere almeno",
+    "capire meglio",
+    "mettere ordine in",
+    "finire",
+    "riprendere",
+    "sbloccare",
+    "rendere meno fragile"
+  ],
+  "today_object": [
+    "la parte più concreta",
+    "i test mancanti",
+    "la correzione vera",
+    "la documentazione che sto rimandando",
+    "la parte di integrazione",
+    "quello che ieri non sono riuscito a chiudere",
+    "i punti ancora aperti",
+    "la situazione nel suo complesso"
+  ],
+  "blocker_start": [
+    "bloccanti:",
+    "come bloccanti",
+    "al momento",
+    "francamente come bloccanti"
+  ],
+  "blockers": [
+    "non sono bloccato ma mi manca ancora contesto",
+    "attendo feedback",
+    "ho una dipendenza esterna",
+    "l'ambiente ogni tanto rema contro",
+    "nessuno, però ci sono ancora parecchie incognite",
+    "il requisito non è chiarissimo",
+    "sto ancora cercando di capire qual è il problema vero",
+    "nulla di formale, ma tutto è un po' più fangoso del previsto"
+  ]
+}

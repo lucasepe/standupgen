@@ -1,0 +1,86 @@
+{
+  "yesterday_start": [
+    "ieri",
+    "ieri principalmente",
+    "nella giornata di ieri",
+    "ieri in gran parte",
+    "ieri soprattutto",
+    "ieri mi sono concentrato su"
+  ],
+  "yesterday_subject": [
+    "ho raccolto contesto",
+    "ho allineato alcune assunzioni",
+    "ho fatto discovery tecnica",
+    "ho rivalutato il perimetro",
+    "ho approfondito alcuni aspetti",
+    "ho chiarito meglio il contesto",
+    "ho verificato la direzione",
+    "ho evitato di introdurre complessità prematura",
+    "ho consolidato alcuni punti aperti",
+    "ho fatto un passaggio di analisi trasversale"
+  ],
+  "yesterday_object": [
+    "sul task corrente",
+    "sulla soluzione proposta",
+    "sul flusso esistente",
+    "sui punti ancora aperti",
+    "sulla direzione implementativa",
+    "sull'approccio più sostenibile",
+    "sulla parte a maggior rischio",
+    "sui dettagli emersi in corso d'opera",
+    "sul perimetro reale dell'intervento",
+    "sulla sequenza migliore dei prossimi passi"
+  ],
+  "today_start": [
+    "oggi",
+    "oggi come prossimo passo",
+    "nella giornata di oggi",
+    "oggi l'obiettivo è",
+    "oggi conto di",
+    "oggi mi focalizzo su"
+  ],
+  "today_action": [
+    "porto avanti",
+    "metto a terra",
+    "proseguo con",
+    "do seguito a",
+    "rendo più concreto",
+    "chiudo almeno",
+    "strutturo meglio",
+    "sblocco",
+    "finalizzo, dove possibile,",
+    "continuo a ridurre"
+  ],
+  "today_object": [
+    "i punti emersi ieri",
+    "la parte più concreta del lavoro",
+    "la convergenza sull'approccio",
+    "i prossimi passi operativi",
+    "la parte di validazione",
+    "gli ultimi aspetti da chiarire",
+    "la riduzione delle incertezze residue",
+    "il passaggio verso l'implementazione",
+    "la messa a fuoco delle priorità",
+    "gli elementi utili a chiudere il cerchio"
+  ],
+  "blocker_start": [
+    "bloccanti:",
+    "come bloccanti",
+    "al momento come bloccanti",
+    "lato bloccanti",
+    "in questo momento",
+    "sul fronte bloccanti"
+  ],
+  "blockers": [
+    "nessuno di formale",
+    "nessuno di particolare rilievo",
+    "sto aspettando un allineamento su un punto aperto",
+    "c'è solo da consolidare una decisione",
+    "attendo conferma su una direzione",
+    "nulla di bloccante, ma ci sono ancora alcune incognite",
+    "nessuno, a parte qualche dipendenza da chiarire",
+    "solo alcuni dettagli da convergere",
+    "niente di strutturale",
+    "dipendo da un paio di chiarimenti per chiudere bene"
+  ]
+}

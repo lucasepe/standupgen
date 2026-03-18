@@ -1,0 +1,32 @@
+# Go build outputs
+standupgen
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage and profiling
+coverage.out
+*.coverprofile
+cpu.prof
+mem.prof
+
+# Build and release directories
+dist/
+build/
+wasm/dist/
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+# Temporary files
+*.env
+*.tmp
+*.swp
+*.swo

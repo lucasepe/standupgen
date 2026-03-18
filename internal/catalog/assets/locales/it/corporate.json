@@ -1,0 +1,70 @@
+{
+  "yesterday_start": [
+    "ieri",
+    "ieri principalmente",
+    "nella giornata di ieri",
+    "ieri in larga parte"
+  ],
+  "yesterday_subject": [
+    "ho allineato il contesto",
+    "ho consolidato il perimetro",
+    "ho lavorato sull'integrazione",
+    "ho portato avanti la validazione",
+    "ho rifinito l'approccio",
+    "ho fatto un approfondimento tecnico",
+    "ho analizzato alcuni edge case",
+    "ho ottimizzato il flusso"
+  ],
+  "yesterday_object": [
+    "del task corrente",
+    "della parte applicativa",
+    "della pipeline esistente",
+    "del componente legacy",
+    "della direzione implementativa",
+    "del flusso end-to-end",
+    "del perimetro di intervento",
+    "della soluzione proposta"
+  ],
+  "today_start": [
+    "oggi",
+    "oggi come prossimo passo",
+    "nella giornata di oggi",
+    "oggi l'obiettivo è"
+  ],
+  "today_action": [
+    "porto avanti",
+    "proseguo con",
+    "finalizzo",
+    "metto a terra",
+    "chiudo, compatibilmente con gli imprevisti,",
+    "rendo più robusta",
+    "estendo",
+    "sblocco"
+  ],
+  "today_object": [
+    "la parte di test",
+    "la rifinitura della soluzione",
+    "la validazione finale",
+    "la parte di integrazione",
+    "la copertura dei casi residui",
+    "la messa a punto del flusso",
+    "la documentazione minima necessaria",
+    "la convergenza sull'approccio"
+  ],
+  "blocker_start": [
+    "bloccanti:",
+    "come bloccanti",
+    "al momento come bloccanti",
+    "lato bloccanti"
+  ],
+  "blockers": [
+    "nessuno di particolare rilievo",
+    "attendo un feedback su una decisione aperta",
+    "dipendo da un chiarimento sul requisito",
+    "c'è un tema aperto sull'ambiente",
+    "sto aspettando convergenza su un punto funzionale",
+    "nulla di bloccante, ma c'è un'incertezza da sciogliere",
+    "solo qualche dipendenza esterna da allineare",
+    "nessuno, salvo sorprese del sistema"
+  ]
+}

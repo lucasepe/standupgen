@@ -1,0 +1,70 @@
+{
+  "yesterday_start": [
+    "yesterday",
+    "yesterday",
+    "yesterday",
+    "during yesterday"
+  ],
+  "yesterday_subject": [
+    "I worked on the refactor",
+    "I fixed a few tests",
+    "I investigated a bug",
+    "I verified the configuration",
+    "I completed an initial analysis",
+    "I reviewed the code",
+    "I corrected a few issues",
+    "I spent time debugging"
+  ],
+  "yesterday_object": [
+    "in the authentication service",
+    "in the batch job",
+    "in the internal dashboard",
+    "in the legacy component",
+    "in the deployment flow",
+    "in the API integration",
+    "in the synchronization flow",
+    "for an intermittent issue"
+  ],
+  "today_start": [
+    "today",
+    "today",
+    "as the next step today",
+    "during today"
+  ],
+  "today_action": [
+    "continue with",
+    "close",
+    "move forward with",
+    "complete",
+    "try to finalize",
+    "focus on",
+    "validate",
+    "pick back up"
+  ],
+  "today_object": [
+    "the missing tests",
+    "the integration work",
+    "the final validation",
+    "the documentation",
+    "the bug fix",
+    "the code cleanup",
+    "the configuration review",
+    "the last checks"
+  ],
+  "blocker_start": [
+    "blockers:",
+    "as blockers",
+    "current blockers:",
+    "active blockers:"
+  ],
+  "blockers": [
+    "none",
+    "waiting for feedback",
+    "waiting for confirmation on one detail",
+    "there is an external dependency",
+    "the environment is not especially stable",
+    "an intermittent issue that I am still narrowing down",
+    "nothing major",
+    "just one open point to clarify"
+  ]
+}

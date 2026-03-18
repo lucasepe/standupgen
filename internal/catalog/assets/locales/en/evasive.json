@@ -1,0 +1,86 @@
+{
+  "yesterday_start": [
+    "yesterday",
+    "yesterday mainly",
+    "during yesterday",
+    "for much of yesterday",
+    "yesterday above all",
+    "yesterday I focused on"
+  ],
+  "yesterday_subject": [
+    "I gathered context",
+    "I aligned a few assumptions",
+    "I did technical discovery",
+    "I re-evaluated the scope",
+    "I dug into a few aspects",
+    "I clarified the context a bit better",
+    "I checked the direction",
+    "I avoided introducing premature complexity",
+    "I consolidated a few open points",
+    "I did a cross-cutting analysis pass"
+  ],
+  "yesterday_object": [
+    "for the current task",
+    "for the proposed solution",
+    "for the existing flow",
+    "for the still-open points",
+    "for the implementation direction",
+    "for the more sustainable approach",
+    "for the highest-risk area",
+    "for details that emerged along the way",
+    "for the actual scope of the work",
+    "for the best sequence of next steps"
+  ],
+  "today_start": [
+    "today",
+    "today as the next step",
+    "during today",
+    "today the goal is to",
+    "today I expect to",
+    "today I am focusing on"
+  ],
+  "today_action": [
+    "move forward with",
+    "land",
+    "continue with",
+    "follow up on",
+    "make more concrete",
+    "close at least",
+    "structure better",
+    "unblock",
+    "finalize, where possible,",
+    "continue reducing"
+  ],
+  "today_object": [
+    "the points that surfaced yesterday",
+    "the most concrete part of the work",
+    "alignment on the approach",
+    "the next operational steps",
+    "the validation work",
+    "the last aspects to clarify",
+    "the remaining uncertainty",
+    "the transition toward implementation",
+    "the prioritization work",
+    "the pieces needed to close the loop"
+  ],
+  "blocker_start": [
+    "blockers:",
+    "as blockers",
+    "right now as blockers",
+    "on the blocker side",
+    "at this moment",
+    "on the blocker front"
+  ],
+  "blockers": [
+    "none in any formal sense",
+    "nothing particularly relevant",
+    "I am waiting for alignment on one open point",
+    "there is only one decision left to consolidate",
+    "I am waiting for confirmation on a direction",
+    "nothing blocking, but there are still a few unknowns",
+    "none, apart from a few dependencies to clarify",
+    "just a few details still converging",
+    "nothing structural",
+    "I depend on a couple of clarifications to close this properly"
+  ]
+}

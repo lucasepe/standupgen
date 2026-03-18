@@ -1,0 +1,70 @@
+{
+  "yesterday_start": [
+    "ieri",
+    "ieri",
+    "ieri",
+    "nella giornata di ieri"
+  ],
+  "yesterday_subject": [
+    "ho lavorato sul refactoring",
+    "ho sistemato alcuni test",
+    "ho investigato un bug",
+    "ho verificato la configurazione",
+    "ho completato una prima analisi",
+    "ho rivisto il codice",
+    "ho corretto alcuni problemi",
+    "ho fatto debugging"
+  ],
+  "yesterday_object": [
+    "del servizio di autenticazione",
+    "del job batch",
+    "della dashboard interna",
+    "del componente legacy",
+    "del deploy",
+    "dell'integrazione con l'API",
+    "del flusso di sincronizzazione",
+    "di una issue intermittente"
+  ],
+  "today_start": [
+    "oggi",
+    "oggi",
+    "come prossimo passo oggi",
+    "nella giornata di oggi"
+  ],
+  "today_action": [
+    "continuo con",
+    "chiudo",
+    "porto avanti",
+    "completo",
+    "provo a finalizzare",
+    "mi concentro su",
+    "valido",
+    "riprendo"
+  ],
+  "today_object": [
+    "i test mancanti",
+    "la parte di integrazione",
+    "la validazione finale",
+    "la documentazione",
+    "la correzione del bug",
+    "la pulizia del codice",
+    "la revisione della configurazione",
+    "gli ultimi controlli"
+  ],
+  "blocker_start": [
+    "bloccanti:",
+    "come bloccanti",
+    "al momento bloccanti:",
+    "bloccanti attuali:"
+  ],
+  "blockers": [
+    "nessuno",
+    "attendo feedback",
+    "attendo conferma su un dettaglio",
+    "c'è una dipendenza esterna",
+    "l'ambiente non è stabilissimo",
+    "un problema intermittente che sto ancora circoscrivendo",
+    "niente di grave",
+    "solo un punto aperto da chiarire"
+  ]
+}

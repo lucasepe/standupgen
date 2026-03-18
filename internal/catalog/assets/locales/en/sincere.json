@@ -1,0 +1,70 @@
+{
+  "yesterday_start": [
+    "yesterday",
+    "yesterday honestly",
+    "to be honest yesterday",
+    "yesterday in practice"
+  ],
+  "yesterday_subject": [
+    "I tried to understand the context",
+    "I read old code",
+    "I lost more time than expected",
+    "I spent time debugging",
+    "I tried to reproduce the problem",
+    "I only clarified part of the task",
+    "I chased something that looked simple",
+    "I fixed a little, but at least something"
+  ],
+  "yesterday_object": [
+    "in the legacy service",
+    "for a vague issue",
+    "in the configuration",
+    "in the deployment flow",
+    "in the external integration",
+    "for an intermittent bug",
+    "for the current task",
+    "in an area I still do not know well"
+  ],
+  "today_start": [
+    "today",
+    "today realistically",
+    "today the plan is to",
+    "today I will try to"
+  ],
+  "today_action": [
+    "move forward with",
+    "close at least",
+    "understand better",
+    "bring order to",
+    "finish",
+    "pick back up",
+    "unblock",
+    "make less fragile"
+  ],
+  "today_object": [
+    "the most concrete part",
+    "the missing tests",
+    "the real fix",
+    "the documentation I have been postponing",
+    "the integration work",
+    "what I could not close yesterday",
+    "the still-open points",
+    "the overall situation"
+  ],
+  "blocker_start": [
+    "blockers:",
+    "as blockers",
+    "at the moment",
+    "honestly, blockers are"
+  ],
+  "blockers": [
+    "I am not blocked, but I still lack context",
+    "waiting for feedback",
+    "I have an external dependency",
+    "the environment pushes back from time to time",
+    "none, but there are still plenty of unknowns",
+    "the requirement is not very clear",
+    "I am still trying to understand what the real problem is",
+    "nothing formal, but everything is muddier than expected"
+  ]
+}

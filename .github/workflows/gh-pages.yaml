@@ -1,0 +1,50 @@
+name: Deploy WASM Demo
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.26.1"
+
+      - name: Prepare WASM demo assets
+        run: |
+          set -euo pipefail
+
+          DIST_DIR="wasm/dist"
+          mkdir -p "$DIST_DIR"
+
+          cp wasm/index.html "$DIST_DIR/index.html"
+          cp wasm/styles.css "$DIST_DIR/styles.css"
+          cp wasm/app.js "$DIST_DIR/app.js"
+          cp "$(go env GOROOT)/lib/wasm/wasm_exec.js" "$DIST_DIR/wasm_exec.js"
+
+          GOOS=js GOARCH=wasm go build -o "$DIST_DIR/app.wasm" ./wasm
+
+          touch "$DIST_DIR/.nojekyll"
+
+      - name: Deploy to gh-pages branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./wasm/dist
+          publish_branch: gh-pages
+          force_orphan: true

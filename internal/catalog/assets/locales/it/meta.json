@@ -1,0 +1,15 @@
+{
+  "language_name": "Italiano",
+  "modes": {
+    "corporate": "corporate",
+    "serious": "serious",
+    "sincere": "sincere",
+    "surreal": "surreal",
+    "evasive": "evasive"
+  },
+  "labels": {
+    "yesterday": "Ieri",
+    "today": "Oggi",
+    "blockers": "Bloccanti"
+  }
+}

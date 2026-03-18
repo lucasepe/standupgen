@@ -1,0 +1,70 @@
+{
+  "yesterday_start": [
+    "yesterday",
+    "yesterday mostly",
+    "during yesterday",
+    "for the most part yesterday"
+  ],
+  "yesterday_subject": [
+    "I aligned the context",
+    "I consolidated the scope",
+    "I worked on the integration",
+    "I pushed validation forward",
+    "I refined the approach",
+    "I did a technical deep dive",
+    "I analyzed a few edge cases",
+    "I optimized the flow"
+  ],
+  "yesterday_object": [
+    "for the current task",
+    "for the application layer",
+    "for the existing pipeline",
+    "for the legacy component",
+    "for the implementation direction",
+    "for the end-to-end flow",
+    "for the intervention perimeter",
+    "for the proposed solution"
+  ],
+  "today_start": [
+    "today",
+    "today as the next step",
+    "during today",
+    "today the goal is to"
+  ],
+  "today_action": [
+    "move forward with",
+    "continue with",
+    "finalize",
+    "land",
+    "close, assuming nothing strange happens,",
+    "make more robust",
+    "extend",
+    "unblock"
+  ],
+  "today_object": [
+    "the testing work",
+    "the final polish on the solution",
+    "the final validation",
+    "the integration work",
+    "coverage for the remaining cases",
+    "the final tuning of the flow",
+    "the minimum necessary documentation",
+    "alignment on the approach"
+  ],
+  "blocker_start": [
+    "blockers:",
+    "as blockers",
+    "right now as blockers",
+    "on the blocker side"
+  ],
+  "blockers": [
+    "nothing particularly relevant",
+    "I am waiting for feedback on an open decision",
+    "I depend on clarification for a requirement",
+    "there is an open environment issue",
+    "I am waiting for convergence on a functional point",
+    "nothing blocking, but there is still some uncertainty to resolve",
+    "just a few external dependencies to align",
+    "none, unless the system gets creative"
+  ]
+}
