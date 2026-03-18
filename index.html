@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>standupgen wasm</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">standupgen / wasm</p>
+        <h1 class="hero-title">Stand-up nonsense.</h1>
+        <p class="lede">
+          Pick a language, pick a mode, optionally pin the seed, and generate a polished excuse for your next sync.
+        </p>
+      </section>
+
+      <section class="panel controls">
+        <div class="field">
+          <label for="language">Language</label>
+          <select id="language"></select>
+        </div>
+
+        <div class="field">
+          <label for="mode">Mode</label>
+          <select id="mode"></select>
+        </div>
+
+        <div class="field field-seed">
+          <div class="seed-row">
+            <label for="seed">Custom seed</label>
+            <label class="switch">
+              <input id="seed-enabled" type="checkbox" />
+              <span>Enable</span>
+            </label>
+          </div>
+          <div class="seed-input-row">
+            <input id="seed" type="text" inputmode="numeric" placeholder="auto" />
+            <button id="random-seed" type="button" class="ghost">Randomize</button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="generate" type="button" class="primary">Generate standup</button>
+        </div>
+
+        <p id="meta-hint" class="meta-hint"></p>
+        <p id="status" class="status">Loading catalog...</p>
+      </section>
+
+      <section class="panel result-panel">
+        <div class="result-title-row">
+          <h2>Output</h2>
+          <span class="result-caption">Rendered as cards so the same data can later target HTML, plain text, Slack, or something stranger.</span>
+        </div>
+        <div id="result" class="result"></div>
+      </section>
+    </main>
+
+    <script src="./wasm_exec.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
